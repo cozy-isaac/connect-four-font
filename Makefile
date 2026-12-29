@@ -5,6 +5,7 @@ SOLVER = font/solver
 all: font
 font:                 ## build the font and copy it into the site
 	cd font && $(PY) build.py Four 21 && cp Four.woff2 ../docs/
+	$(PY) tools/stamp.py
 $(SOLVER)/%: $(SOLVER)/%.cpp $(SOLVER)/eng.h $(SOLVER)/c4.h
 	$(CXX) -std=c++17 -O3 $< -o $@
 test: font $(SOLVER)/ref          ## 300 games against the reference engine

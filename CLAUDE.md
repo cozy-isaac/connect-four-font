@@ -12,6 +12,7 @@ A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. Se
 - After changing the font, run `make test`. Boards must match the reference exactly; there is no acceptable mismatch rate.
 - If the Connect Four search or scoring changes, change `solver/eng.h` and `four.py` together, or the check means nothing.
 - `glyphs.pkl` maps glyph ids to names for the checkers. It is rewritten by each build, so check only the font you just built.
+- `make` runs `tools/stamp.py`, which puts the font's fingerprint in its address on the page. Without it, browsers keep showing the old font after a change. Copy the font into `docs/` with `make`, not by hand.
 - The focused and unfocused states of the board are plain CSS on the page (`:focus-within`, `:placeholder-shown`), not part of the font.
 - The text box must start empty, with the empty board as its placeholder. With text already in it, tabbing in or clicking the left edge puts the cursor before that text and moves are lost. The textarea also ignores clicks (`pointer-events:none`) so that its label focuses it and the cursor stays put.
 - The 49 boards in "How this works" come from a real decision. Redraw them with `make figure` if the engine changes.
