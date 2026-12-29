@@ -4,6 +4,8 @@ A font that plays Connect Four using nothing but OpenType substitution rules. Ty
 
 **[Play it in your browser](https://cozy-isaac.github.io/connect-four-font/)**
 
+[![A Connect Four board drawn by the font, with four yellow discs in a column and the words: the font wins](docs/preview.png)](https://cozy-isaac.github.io/connect-four-font/)
+
 Type `four`, then column numbers: `four 4 3 5`. You go first. With the font feature `ss01` on, numbers alone start a game; the demo page uses that.
 
 Tested in Chrome only. Safari uses a different text shaper and may not work.
