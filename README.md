@@ -2,6 +2,8 @@
 
 A font that plays Connect Four using nothing but OpenType substitution rules. Type into a plain text box and the font draws the board and its reply. The demo page has no JavaScript.
 
+**[Play it in your browser](https://cozy-isaac.github.io/connect-four-font/)**
+
 Type `four`, then column numbers: `four 4 3 5`. You go first. With the font feature `ss01` on, numbers alone start a game; the demo page uses that.
 
 Tested in Chrome only. Safari uses a different text shaper and may not work.
@@ -30,6 +32,8 @@ The scores come from a small table trained on about 39,000 positions solved by p
 | 8-move search | 206 | 35 | 59 |
 | 10-move search | 179 | 24 | 97 |
 
-## Credits
+## License and credits
 
-Letter outlines are adapted from the DejaVu fonts; see `third_party/dejavu/LICENSE.txt`. Inspired by [Shellvetica](https://eieio.games/shellvetica/) and [Geist Mono Highlight](https://geist-mono-highlight.vercel.app/).
+The code is under the [MIT License](LICENSE). The fonts it builds on keep their own licenses.
+
+Letter outlines are adapted from the DejaVu fonts; see `third_party/dejavu/LICENSE.txt`. The demo page's text is set in Rubik, under the SIL Open Font License; see `docs/Rubik-OFL.txt`. Inspired by [Shellvetica](https://eieio.games/shellvetica/) and [Geist Mono Highlight](https://geist-mono-highlight.vercel.app/).

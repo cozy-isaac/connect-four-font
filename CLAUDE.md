@@ -5,7 +5,7 @@ A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. Se
 ## Layout
 - `font/four.py`: the game and search, written as lookups. `font/otlib.py`: the assembler that turns rules into GSUB/GDEF bytes. `font/build.py`: outlines, colours, and saving the font.
 - `font/table.txt` (learned scores) and `font/book.json` (openings) are inputs to the font. `font/solver/` made them.
-- `docs/`: static site for GitHub Pages. `Four.woff2` there is a build output that is committed on purpose.
+- `docs/`: static site for GitHub Pages. `Four.woff2` there is a build output that is committed on purpose. `Rubik.woff2` is the page's text font, hosted here so that the page loads nothing from other sites.
 
 ## Rules for changes
 - Keep the demo page free of JavaScript. That is the point of it.

@@ -2,16 +2,16 @@
 <html lang="en"><head><meta charset="utf-8"><title>Connect Four in a font</title>
 <meta name="description" content="Play Connect Four against a font. No JavaScript, just OpenType rules.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&display=swap">
 <style>
 @font-face{font-family:Four;src:url(Four.woff2) format("woff2")}
+@font-face{font-family:Rubik;font-weight:400 600;font-display:swap;src:url(Rubik.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#ff7a66,#34110d);--ink:light-dark(#2a0b06,#ffe9e2);--band:light-dark(#fff,#210a07);--card:light-dark(#fff3ef,#4a1b14);--hole:light-dark(#d5d9e6,#4b3a40)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}.band>*{max-width:1040px;margin-inline:auto}
 h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:600}h2{font-size:26px;line-height:1.15;margin:0 0 12px;font-weight:600}
-p{margin:0 0 14px;max-width:62ch}code{font:.95em ui-monospace,Menlo,Consolas,monospace}
+p{margin:0 0 14px;max-width:62ch}a{color:inherit;text-underline-offset:3px}code{font:.95em ui-monospace,Menlo,Consolas,monospace}
 </style></head><body><main>
 <style>
 .play{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}
@@ -82,5 +82,6 @@ svg path,svg use{stroke-linecap:round;fill:none}.u{stroke:#ff4d50;stroke-width:8
 <h3>It plays the safest column</h3>
 <p>The font expects you to find your best reply every time, so each move is only worth its outlined board. Here, four of the seven moves would let you force a win. Column 3 has the best score left, so that’s where the disc goes.</p>
 <p>Then the hidden copies are swapped away, and the symbols that remain are drawn as the board you see. All of this happens again each time you press a key.</p>
+<p><a href="https://github.com/cozy-isaac/connect-four-font">See the code on GitHub</a></p>
 </div></section>
 </main></body></html>
