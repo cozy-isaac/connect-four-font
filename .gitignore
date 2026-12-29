@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+*.pkl
+/font/Four.*
+/font/solver/ref
+/font/solver/match
+/font/solver/explain
+/shots/
+.DS_Store
