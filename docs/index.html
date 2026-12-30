@@ -13,7 +13,7 @@
 <meta property="og:image:alt" content="A Connect Four board drawn by the font, with four yellow discs in a column and the words: the font wins">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-@font-face{font-family:Four;src:url(Four.woff2?v=5cf4b886) format("woff2")}
+@font-face{font-family:Four;src:url(Four.woff2?v=8732630e) format("woff2")}
 @font-face{font-family:Rubik;font-weight:400 600;font-display:swap;src:url(Rubik.woff2) format("woff2")}
 :root{color-scheme:light dark;--bg:light-dark(#ff7a66,#34110d);--ink:light-dark(#2a0b06,#ffe9e2);--band:light-dark(#fff,#210a07);--card:light-dark(#fff3ef,#4a1b14);--hole:light-dark(#d5d9e6,#4b3a40)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,7 +21,7 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
 .band{padding:clamp(20px,3.5vw,48px) max(5vw,16px)}.band>*{max-width:1040px;margin-inline:auto}
 h1{font-size:clamp(32px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:600}h2{font-size:26px;line-height:1.15;margin:0 0 12px;font-weight:600}
-p{margin:0 0 14px;max-width:62ch}a{color:inherit;text-underline-offset:3px}code{font:.95em ui-monospace,Menlo,Consolas,monospace}
+p{margin:0 0 14px;max-width:62ch}a{color:inherit;text-underline-offset:3px}.file{font-size:22px;line-height:1.2;font-weight:600;margin:0 0 8px}code{font:.95em ui-monospace,Menlo,Consolas,monospace}
 </style></head><body><main>
 <style>
 .play{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 48px;align-items:center}
@@ -46,7 +46,7 @@ form:has(textarea:placeholder-shown) .under{visibility:hidden}
 @media(max-width:820px){.play{grid-template-columns:minmax(0,1fr)}form{margin-inline:auto}}
 </style>
 <section class="band"><div class="play">
-<div><h1>This font plays Connect Four</h1>
+<div><hgroup><p class="file">ConnectFour.ttf</p><h1>This font plays Connect Four</h1></hgroup>
 <p>You’re red and go first. Type a column number from 1 to 7 and the font answers in yellow.</p>
 <p>There’s no JavaScript here: the board is a text box, and all it holds is the numbers you type.</p>
 <p>The font plays well. It knows its openings and checks every reply you could make.</p>

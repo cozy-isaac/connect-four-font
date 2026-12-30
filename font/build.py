@@ -94,7 +94,7 @@ fb = FontBuilder(UPM, isTTF=True); fb.setupGlyphOrder(order); fb.setupCharacterM
 ASC, DESC = 900, TOP - 6 * CELL - 420
 fb.setupHorizontalMetrics({n: (adv.get(i, 0), getattr(full[n], "xMin", 0) or 0) for i, n in enumerate(order)})
 fb.setupHorizontalHeader(ascent=ASC, descent=DESC)
-fb.setupNameTable({"familyName": "Four Sans", "styleName": "Regular", "copyright": "Letter outlines derived from DejaVu Sans Mono (Bitstream Vera licence)."})
+fb.setupNameTable({"familyName": "Four Sans", "styleName": "Regular", "copyright": "Letter outlines derived from DejaVu Sans Mono (Bitstream Vera license)."})
 fb.setupOS2(sTypoAscender=ASC, sTypoDescender=DESC, sTypoLineGap=0, usWinAscent=ASC, usWinDescent=-DESC, fsSelection=0xC0, version=4); fb.setupPost(keepGlyphNames=False)
 f = fb.font
 f["COLR"] = buildCOLR(layers, version=0, glyphMap=f.getReverseGlyphMap())

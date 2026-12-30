@@ -3,7 +3,7 @@
 A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. See README.md for the commands. This folder is its own git repo and must work without anything outside it.
 
 ## Layout
-- `font/four.py`: the game and search, written as lookups. `font/otlib.py`: the assembler that turns rules into GSUB/GDEF bytes. `font/build.py`: outlines, colours, and saving the font.
+- `font/four.py`: the game and search, written as lookups. `font/otlib.py`: the assembler that turns rules into GSUB/GDEF bytes. `font/build.py`: outlines, colors, and saving the font.
 - `font/table.txt` (learned scores) and `font/book.json` (openings) are inputs to the font. `font/solver/` made them.
 - `docs/`: static site for GitHub Pages. `Four.woff2` there is a build output that is committed on purpose. `Rubik.woff2` is the page's text font, hosted here so that the page loads nothing from other sites. `preview.png` (1200×630) is the link preview and README picture: the game `4435526` drawn with the font. Its address in the page's `og:image` tag must be a full URL.
 
@@ -20,7 +20,7 @@ A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. Se
 - Before finishing a change, type into the real page in Chrome (`tools/try_page.py`). Shaping can be right in HarfBuzz and still wrong in a browser while typing.
 
 ## How the rules work
-- Almost everything is GSUB type 8 (reverse chaining single substitution). It is contextual, works in place from right to left, and so can ripple a signal leftwards in one pass.
+- Almost everything is GSUB type 8 (reverse chaining single substitution). It is contextual, works in place from right to left, and so can ripple a signal leftward in one pass.
 - Working glyphs are all class "mark" in GDEF, so a lookup can use a mark filtering set to see only some of them.
 - Fonts cannot loop. The same lookups are listed once per move in the LookupList but stored once, so each extra move costs little space.
 - Connect Four gives every square's glyph its own position. Rules can then restrict columns and edges by glyph identity, with no border cells. Chess does not do this and is far more expensive. Use the Connect Four approach for new games.
@@ -30,6 +30,6 @@ A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. Se
 - Table checking also has a byte budget of 64 times the table's size. Shared lookups can exceed it, so the build appends zero padding, which costs almost nothing in WOFF2. A font over either limit fails silently: the text just shows as plain letters.
 - Shaping has a budget of max(65,536, 4,096 per character) operations. A contextual match is charged its span in glyphs, but spans over 255 are free. `rev()` pads lookahead to 256 with match-anything coverage, and PAD glyphs after the board keep something there to match.
 - Never add that padding to type 6 lookups. HarfBuzz tests lookahead before backtrack there, so every failed match pays for it.
-- Free spans also skip the "unsafe to break" flags. Chrome uses those to reuse old shaping while you type, and shows a stale mix without them. The last lookup in each `build.py` touches every neighbouring pair to set them. Keep it last.
+- Free spans also skip the "unsafe to break" flags. Chrome uses those to reuse old shaping while you type, and shows a stale mix without them. The last lookup in each `build.py` touches every neighboring pair to set them. Keep it last.
 - `optional("ss01")` in `otlib.py` wraps lookups in a feature that is off by default.
 - Every keystroke replays the whole game, so time per move adds up.
