@@ -34,6 +34,15 @@ The scores come from a small table trained on about 39,000 positions solved by p
 | 8-move search | 206 | 35 | 59 |
 | 10-move search | 179 | 24 | 97 |
 
+<!--more-->
+## More fonts like this
+- [Garden.ttf](https://cozy-isaac.github.io/garden-font/): turns writing into a garden
+- [Othello.ttf](https://cozy-isaac.github.io/othello-font/): plays Othello
+- [Minesweeper.ttf](https://cozy-isaac.github.io/minesweeper-font/): turns words into minefields
+- [Life.ttf](https://cozy-isaac.github.io/life-font/): brings your words to life
+- [Chess.ttf](https://cozy-isaac.github.io/chess-font/): plays chess, as well as you like
+<!--/more-->
+
 ## License and credits
 
 The code is under the [MIT License](LICENSE). The fonts it builds on keep their own licenses.
