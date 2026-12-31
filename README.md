@@ -41,6 +41,7 @@ The scores come from a small table trained on about 39,000 positions solved by p
 - [Minesweeper.ttf](https://cozy-isaac.github.io/minesweeper-font/): turns words into minefields
 - [Life.ttf](https://cozy-isaac.github.io/life-font/): brings your words to life
 - [Chess.ttf](https://cozy-isaac.github.io/chess-font/): plays chess, as well as you like
+- [Broadside.ttf](https://cozy-isaac.github.io/broadside-font/): sinks battleships
 <!--/more-->
 
 ## License and credits
