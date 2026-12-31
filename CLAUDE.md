@@ -8,6 +8,7 @@ A font that plays through OpenType GSUB rules, plus the demo page in `docs/`. Se
 - `docs/`: static site for GitHub Pages. `Four.woff2` there is a build output that is committed on purpose. `Rubik.woff2` is the page's text font, hosted here so that the page loads nothing from other sites. `preview.png` (1200×630) is the link preview and README picture: the game `4435526` drawn with the font. Its address in the page's `og:image` tag must be a full URL.
 
 ## Rules for changes
+- "How this works" on the page gives exact figures (steps, rules, symbols, file size). Check them again after changing the rules.
 - Keep the demo page free of JavaScript. That is the point of it.
 - After changing the font, run `make test`. Boards must match the reference exactly; there is no acceptable mismatch rate.
 - If the Connect Four search or scoring changes, change `solver/eng.h` and `four.py` together, or the check means nothing.
